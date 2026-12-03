@@ -1,0 +1,6 @@
+{
+  "name": "TRADE LAB",
+  "description": "교환 비율, 숫자 속 원리를 발견하다 — 고등학교 통합사회2 국제 분업과 무역 교역 조건 집중 실험실",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
